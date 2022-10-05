@@ -1,0 +1,7 @@
+Welcome to the TEST wiki!
+
+| Folder | Description of folder|
+| Code |Contains the Matlab code file of the Assignment|
+| Simulation |Contains the Matlab Simulink file of the assignment|
+
+
